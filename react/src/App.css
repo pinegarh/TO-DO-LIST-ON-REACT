@@ -1,0 +1,22 @@
+h1 {
+  font-weight: 700;
+}
+input {
+  width: 100%;
+
+}
+.to-do {
+ 
+}
+.kg-1 {
+  margin: 7px 3px;
+}
+.kg-button{
+  min-width: 100px;
+
+}
+.kg-button:hover{
+  background-color: #007bff;
+  color: white;
+  transition: 0.3s;
+}
